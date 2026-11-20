@@ -91,6 +91,8 @@ if (isset($_GET['retour'])) {
                 <button type="submit" class="btn btnNoir">Se connecter</button>
             </form>
 
+            <p class="compteLien"><a href="mot_de_passe_oublie.php">Mot de passe oublié ?</a></p>
+
             <p class="compteLien">Pas encore de compte ? <a href="inscription.php">Inscrivez-vous</a></p>
         </div>
     </section>
