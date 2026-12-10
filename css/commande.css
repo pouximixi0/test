@@ -1,0 +1,147 @@
+.commande {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+}
+
+.commandeDeux {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 30px;
+  max-width: 1100px;
+}
+
+.commandeDeux .commandeFormulaire {
+  flex: 1 1 380px;
+}
+
+.commandeFormulaire {
+  padding: 30px;
+  background-color: #fff;
+  border: 1px solid var(--grisClair);
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(54, 54, 54, 0.05);
+}
+
+.commandeFormulaire h2,
+.commandeBloc h2 {
+  margin: 0;
+  font-size: 22px;
+  text-transform: uppercase;
+}
+
+.commandeBloc {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--grisClair);
+}
+
+.facultatif {
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: 0;
+  color: var(--gris);
+}
+
+.commandeAdresse,
+.commandeCase {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border: 1px solid var(--grisClair);
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.commandeCase {
+  font-weight: 700;
+}
+
+.commandeNote {
+  margin: 0;
+  font-size: 13px;
+  color: var(--gris);
+}
+
+.commandeBoutons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.commandeBoutons .btn {
+  text-decoration: none;
+  text-align: center;
+}
+
+.commandeRecap {
+  flex: 1 1 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 28px;
+  background-color: var(--noir);
+  color: var(--blanc);
+  border-radius: 12px;
+}
+
+.commandeRecap h2 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  text-transform: uppercase;
+}
+
+.commandeRecap h3 {
+  margin: 14px 0 0;
+  font-size: 14px;
+  text-transform: uppercase;
+  color: var(--grisClair);
+}
+
+.commandeLigne {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  font-size: 15px;
+  color: var(--grisClair);
+}
+
+.commandeTotal {
+  padding-top: 14px;
+  border-top: 1px solid var(--gris);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--blanc);
+}
+
+.commandeAdresseTexte {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.commandeLien {
+  color: var(--orange);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.commandeRecap .btn {
+  align-self: flex-start;
+  text-decoration: none;
+}
+
+@media (max-width: 700px) {
+  .commandeFormulaire {
+    padding: 22px;
+  }
+
+  .commandeRecap {
+    padding: 22px;
+  }
+}

@@ -75,8 +75,11 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             header("Location: connexion.php?retour=panier");
             exit();
         }
-        $_SESSION['panier'] = [];
-        header("Location: panier.php?status=commande");
+        if (count($_SESSION['panier']) == 0) {
+            header("Location: panier.php?status=vide");
+            exit();
+        }
+        header("Location: commande.php");
         exit();
     }
 
@@ -140,8 +143,10 @@ foreach ($_SESSION['panier'] as $id => $quantite) {
         <?php if ($status == "ajoute") { ?>
             <p class="message messageOk">L'article a bien été ajouté à votre panier.</p>
             <a href="articles.php" class="btn btnOrange">continuer vos achats</a>
-        <?php } elseif ($status == "commande") { ?>
-            <p class="message messageOk">Votre commande a bien été enregistrée</p>
+        <?php } elseif ($status == "stock") { ?>
+            <p class="message messageErreur">Le stock d'un article a changé, votre panier a été ajusté.</p>
+        <?php } elseif ($status == "vide") { ?>
+            <p class="message messageErreur">Votre panier est vide, ajoutez un article avant de commander.</p>
         <?php } elseif ($status == "introuvable") { ?>
             <p class="message messageErreur">Cet article n'existe plus.</p>
         <?php } ?>

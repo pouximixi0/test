@@ -67,6 +67,8 @@ if (isset($_GET['retour'])) {
 
             <?php if ($status == "inscrit") { ?>
                 <p class="message messageOk">Votre compte a bien été créé, vous pouvez vous connecter.</p>
+            <?php } elseif ($status == "reinitialise") { ?>
+                <p class="message messageOk">Votre mot de passe a bien été modifié, vous pouvez vous connecter.</p>
             <?php } elseif ($status == "error") { ?>
                 <p class="message messageErreur">Email ou mot de passe incorrect.</p>
             <?php } elseif ($status == "vide") { ?>
